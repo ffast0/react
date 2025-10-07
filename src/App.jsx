@@ -4,6 +4,8 @@ import Layout from './pages/Layout'
 import Create from './pages/Create'
 import Products from './pages/Products'
 import Home from './pages/Home'
+import page from './pages/page'
+import Pagess from './pages/Pagess'
 
 const App = () => {
   return (
@@ -13,6 +15,7 @@ const App = () => {
           <Route index element={<Products/>}/>
           <Route path='create' element={<Create/>}/>
           <Route path='home' element={<Home/>}/>
+          <Route path='page' element={<Pagess/>}/>
         </Route>
       </Routes>
     </div>
