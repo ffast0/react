@@ -3,6 +3,7 @@ import { Route, Routes } from 'react-router-dom'
 import Layout from './pages/Layout'
 import Create from './pages/Create'
 import Products from './pages/Products'
+import Home from './pages/Home'
 
 const App = () => {
   return (
@@ -11,6 +12,7 @@ const App = () => {
         <Route path='/' element={<Layout/>}>
           <Route index element={<Products/>}/>
           <Route path='create' element={<Create/>}/>
+          <Route path='home' element={<Home/>}/>
         </Route>
       </Routes>
     </div>
