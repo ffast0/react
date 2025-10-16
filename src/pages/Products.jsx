@@ -49,10 +49,10 @@ const Products = () => {
         Name:{product.name}
         </Typography>
         <Typography>
-        Email:{product.email}
+        <b>Email:</b>{product.email}
         </Typography>
         <Typography>
-        Password:{product.pass}
+        <b>Password:</b>{product.pass}
         </Typography>
       </CardBody>
       <CardFooter className="pt-0">
