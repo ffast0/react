@@ -20,7 +20,7 @@ const Products = () => {
 
    async function handleDelete(id) {
     await instance.delete(`/Schema/${id}`)
-   }
+   }  
    
    const {isLoading, error, data} = useQuery({
     queryKey: ["getProducts"],

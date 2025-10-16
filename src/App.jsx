@@ -4,7 +4,6 @@ import Layout from './pages/Layout'
 import Create from './pages/Create'
 import Products from './pages/Products'
 import Home from './pages/Home'
-import page from './pages/page'
 import Pagess from './pages/Pagess'
 
 const App = () => {
