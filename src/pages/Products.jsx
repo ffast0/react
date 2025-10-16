@@ -46,13 +46,13 @@ const Products = () => {
         <Card className="mt-6 w-96 border-[1px] border-gray-700 pr-[5px]!important">
       <CardBody>
         <Typography variant="h5" color="blue-gray" className="mb-2">
-          {product.name}
+        Name:{product.name}
         </Typography>
         <Typography>
-          {product.email}
+        Email:{product.email}
         </Typography>
         <Typography>
-          {product.pass}
+        Password:{product.pass}
         </Typography>
       </CardBody>
       <CardFooter className="pt-0">
